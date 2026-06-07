@@ -1,13 +1,11 @@
 # VLESS Encryption Vision
 
-基于 Xray 的 VLESS Encryption + XTLS Vision 一键安装和管理脚本，适合在落地机部署，并通过中转机以内网方式访问。
+基于 Xray 的 VLESS Encryption + XTLS Vision 一键安装和管理脚本。
 
 脚本安装后使用 `enc` 打开中文交互菜单，可添加、修改、删除、查看节点，自动生成 VLESS 导入链接，也可以一键卸载 Xray 与脚本文件。
 
 ## 特性
 
-* 支持安装 / 更新 Xray，并检测是否支持 VLESS Encryption
-* 支持 VLESS Encryption 原生配置，不依赖 TLS 和 REALITY
 * 支持 `mlkem768` 与 `x25519` 两种认证方式，默认 `mlkem768`
 * 支持 `native`、`xorpub`、`random` 三种外观模式，默认 `random`
 * 支持 `0rtt` / `1rtt`，默认 `0rtt`
@@ -41,7 +39,6 @@ enc
 | 网络 | `raw` |
 | 传输安全 | `none` |
 
-添加节点时，除端口必须手动填写外，其余选项直接回车即可使用默认值。
 
 ## 菜单功能
 
@@ -79,7 +76,6 @@ cmd:    /usr/local/bin/enc
 
 * 本脚本面向 Linux VPS，需要 root 权限运行。
 * 监听地址默认使用服务器公网 IP。如果只希望中转机访问，请填写落地机上能被中转机访问的内网地址。
-* 本项目不配置 TLS / REALITY，客户端也应使用 `security=none`。
 * VLESS Encryption 仍属于较新的 Xray 功能，请使用支持该功能的客户端内核。
 
 ## 参考
